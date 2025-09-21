@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DP Problem Solver</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dynamic Programming Problem Solver</h1>
+        <form id="dpForm">
+            <select id="problem" required>
+                <option value="" disabled selected>Select a DP problem</option>
+                <option value="fibonacci">Fibonacci</option>
+                <option value="knapsack">Knapsack</option>
+                <option value="lcs">Longest Common Subsequence</option>
+                <option value="editDistance">Edit Distance</option>
+                <option value="coinChange">Coin Change</option>
+                <option value="matrixChain">Matrix Chain</option>
+                <option value="subsetSum">Subset Sum</option>
+                <option value="lis">Longest Increasing Subsequence</option>
+            </select>
+
+            <!-- Inputs for different problems will be shown dynamically -->
+            <div id="fibonacciInput" class="problem-input">
+                <input type="number" id="fibonacciNumber" placeholder="Enter a number" min="1">
+            </div>
+
+            <div id="knapsackInput" class="problem-input" style="display: none;">
+                <input type="text" id="knapsackWeights" placeholder="Enter weights (comma separated)">
+                <input type="text" id="knapsackValues" placeholder="Enter values (comma separated)">
+                <input type="number" id="knapsackCapacity" placeholder="Enter capacity" min="1">
+            </div>
+
+            <div id="lcsInput" class="problem-input" style="display: none;">
+                <input type="text" id="lcsString1" placeholder="Enter first string">
+                <input type="text" id="lcsString2" placeholder="Enter second string">
+            </div>
+        
+            <div id="editDistance" class="problem-input" style="display: none;">
+                <input type="text" id="edit-string1" placeholder="Enter first string" />
+                <input type="text" id="edit-string2" placeholder="Enter second string" />
+            </div>
+
+            <div id="coinChange" class="problem-input" style="display: none;">
+                <input type="text" id="coin-denominations" placeholder="Enter denominations (comma separated)" />
+                <input type="text" id="coin-amount" placeholder="Enter amount" />
+            </div>
+
+            <div id="matrixChain" class="problem-input" style="display: none;">
+                <input type="text" id="matrix-dimensions" placeholder="Enter dimensions (comma separated)" />
+            </div>
+
+            <div id="subsetSum" class="problem-input" style="display: none;">
+                <input type="text" id="subset-set" placeholder="Enter set (comma separated)" />
+                <input type="text" id="subset-sum" placeholder="Enter sum" />
+            </div>
+
+            <div id="lis" class="problem-input" style="display: none;">
+                <input type="text" id="lis-array" placeholder="Enter array (comma separated)" />
+            </div>
+
+
+            <button type="submit">Solve Problem</button>
+        </form>
+
+        <div id="output" class="output-box" style="display: none;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

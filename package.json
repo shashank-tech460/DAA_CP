@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "daa-cp": "file:",
+    "express": "^4.21.0",
+    "node": "^22.9.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "name": "daa-cp",
+  "version": "1.0.0",
+  "main": "server.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
